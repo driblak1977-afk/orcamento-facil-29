@@ -1,0 +1,9 @@
+{
+  "name": "Orçamento Fácil do Adri",
+  "short_name": "Orçamento Fácil",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#111111",
+  "theme_color": "#ff6b00",
+  "icons": [{"src": "icone_pintor_casa.png","sizes": "512x512","type": "image/png","purpose": "any maskable"}]
+}
